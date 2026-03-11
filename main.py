@@ -1,6 +1,7 @@
 print('ok')
 print('ok')
 print('hi')
+print('hi')
 print('ok')
 print('ok')
 print('ok')
